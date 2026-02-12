@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitguard"
+version = "0.1.0"
+description = "Pre-commit security and quality checker that actually works"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Jim (SophiesJim)", email = "jimforso@gmail.com"}
+]
+keywords = ["git", "security", "secrets", "pre-commit", "cli", "developer-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/sophiesjim/gitguard"
+Issues = "https://github.com/sophiesjim/gitguard/issues"
+Documentation = "https://github.com/sophiesjim/gitguard#readme"
+
+[project.scripts]
+gitguard = "gitguard:main"
+
+[tool.setuptools]
+py-modules = ["gitguard"]
