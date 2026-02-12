@@ -109,7 +109,16 @@ MIT
 
 Free for individuals. Pro for teams. Enterprise for organizations.
 
-[Get Started](https://github.com/sophiesjim/gitguard) | [Documentation](#) | [Pricing](#)
+## Support Development
+
+If GitGuard saved you from a leaked secret, consider supporting development:
+
+**Bitcoin:** `1Hfawmfg7uS5PpTgS26L3SGwhb6Y7B5Lmf`  
+**Ethereum:** `0x081AA6658fe109659351cCA3a9f47edd7811fb04`
+
+All donations go directly to improving GitGuard and building more security tools for developers.
+
+[Get Started](https://github.com/sophiesjim/gitguard-cli) | [Documentation](#) | [Pricing](#)
 
 ---
 
